@@ -1,0 +1,11 @@
+{
+  "name": "saralweb-sde-assignment",
+  "version": "1.0.0",
+  "description": "Merge Discontinuous Time Ranges - Saralweb SDE assignment",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "author": "Abhishek Singh",
+  "license": "MIT"
+}
